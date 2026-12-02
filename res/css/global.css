@@ -26,9 +26,30 @@ section {
     height: fit-content;
 }
 
+article {
+    padding: 1em;
+}
+
+.banner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
 h1 {
     font-optical-sizing: auto;
     font-size: 1.5em;
+}
+h4 {
+    margin: 0;
+}
+
+span.tag {
+    background-color: #a5929299;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 0.8em;
 }
 
 a {
@@ -36,7 +57,7 @@ a {
     text-decoration: none;
 }
 
-button {
+button, .btn {
     padding: 15px 20px;
     border-radius: 10px;
     border: 1px solid lightgray;
@@ -45,10 +66,25 @@ button {
     display: flex;
 }
 
-button:hover {
+button:hover, .btn:hover {
     background-color: #a4a4a499;
 }
 
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.button-group > .btn {
+    margin: 10px 0;
+}
+
+.card {
+    background-color: #a5929299;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
 .glassmorph {
     background-color: #a4a4a40a;
     backdrop-filter: blur(5px);
@@ -74,9 +110,52 @@ button:hover {
     height: 30px;
     margin: 0 5px;
 }
+.icon-small {
+    fill: white;
+    color: white;
+    width: 20px;
+    height: 20px;
+    margin: 0 2px;
+}
+
+.email {
+   word-wrap: break-word;
+}
+.email:hover {
+    text-decoration: underline;
+}
+
+.padded {
+    padding: 1em;
+}
+.padded-2 {
+    padding: 2em;
+}
 
 .w-30 {
     max-width: 100vw;
+}
+.w-80 {
+    max-width: 80vw;
+}
+
+.fx-h {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.fx-v {
+    display: flex;
+    flex-direction: column;
+}
+
+.gap-30 {
+    gap: 30px;
+}
+.gap-10 {
+    gap: 10px;
 }
 
 .text-medium {
@@ -91,6 +170,11 @@ button:hover {
 
 .SCH-logo {
     height: 250px;
+    width: 333px;
+}
+.SCH-logo-small {
+    height: 100px;
+    width: 133px;
 }
 
 .SCH-font {
@@ -117,5 +201,14 @@ button:hover {
     .SCH-bg {
         background-position: center;
         box-shadow: inset 0 0 50px 50px rgba(0, 0, 0, 1);
+    }
+
+    .banner {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        justify-content: center;
+        align-items: center;
     }
 }
