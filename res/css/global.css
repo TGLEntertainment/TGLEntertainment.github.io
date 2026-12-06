@@ -1,6 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+@keyframes pulse {
+  0% { width: 25px; height: 35px; bottom: 30px; right: 30px; background-color: #0006;}
+  50% { width: 35px; height: 45px; bottom: 25px; right: 25px; background-color: #fff4;}
+  0% { width: 25px; height: 35px; bottom: 30px; right: 30px; background-color: #0006;}
+}
+
 :root {
     --bg-color: #1e1e1e;
 }
@@ -79,6 +85,20 @@ button:hover, .btn:hover {
     margin: 10px 0;
 }
 
+.overlay-bottom-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    white-space: nowrap;
+    border-radius: 300px !important;
+    width: 25px;
+    height: 35px;
+    overflow: hidden;
+    animation-name: pulse;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
 .card {
     background-color: #a5929299;
     border-radius: 10px;
@@ -86,7 +106,7 @@ button:hover, .btn:hover {
     border: 1px solid rgba(255, 255, 255, 0.18);
 }
 .glassmorph {
-    background-color: #a4a4a40a;
+    background-color: #0006;
     backdrop-filter: blur(5px);
     border-radius: 10px;
     box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
@@ -116,6 +136,26 @@ button:hover, .btn:hover {
     width: 20px;
     height: 20px;
     margin: 0 2px;
+}
+
+.media-full {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 10px;
+}
+.media-third {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 10px;
+}
+
+.media-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    overflow-x: auto;
+    margin: 20px 0 0 0;
 }
 
 .email {
@@ -183,7 +223,7 @@ button:hover, .btn:hover {
 }
 
 .SCH-bg {
-    background-image: url("../img/diorama_MM.png");
+    background-image: url("../img/SCH/diorama_MM.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: -113vw 0;
@@ -196,6 +236,12 @@ button:hover, .btn:hover {
 
     .w-30 {
         max-width: 30vw;
+    }
+
+    .media-third {
+        width: 30%;
+        aspect-ratio: 16/9;
+        border-radius: 10px;
     }
 
     .SCH-bg {
